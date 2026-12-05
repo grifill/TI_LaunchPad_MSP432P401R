@@ -1,0 +1,3 @@
+/home/gfilatov/env/github/TI_LaunchPad_MSP432P401R/projects/hello/build/CMakeFiles/hello.elf.dir
+/home/gfilatov/env/github/TI_LaunchPad_MSP432P401R/projects/hello/build/CMakeFiles/edit_cache.dir
+/home/gfilatov/env/github/TI_LaunchPad_MSP432P401R/projects/hello/build/CMakeFiles/rebuild_cache.dir

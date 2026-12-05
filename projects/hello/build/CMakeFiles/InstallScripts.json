@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/gfilatov/env/github/TI_LaunchPad_MSP432P401R/projects/hello/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
